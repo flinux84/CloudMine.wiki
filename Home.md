@@ -8,13 +8,16 @@ Funktionella Krav  - Epics
 
 - Som användare vill jag kunna ladda upp valfri filer till mitt privata moln.
 - Som användare vill jag kunna ladda ner mina filer som jag tidigare har laddat upp.
-- Som användare vill jag att mitt moln kräver inlogg och lösenord så bara jag har tillgång.
+- Som användare vill jag att mitt moln kräver inloggning och lösenord så bara jag har tillgång.
+- Som användare vill jag kunna dela en publik länk till valfri fil.
 
 Icke-Funktionella Krav
 
-- Asp.net Core
+- HTTPS med certifikat.
+- Loginfunktionalitet (MVC inbyggda) 
+- Asp.net Core 1.1
 - SQL dB
-- FileTable/BlobTable
+- Filestream storage in database/BlobTable
 - MVC - klientapplikation
 - Code first 
 - Rest API
