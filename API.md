@@ -1,6 +1,137 @@
 Sökväg och nuvarande version till api:t  
 
-[ApiVersion( "1.0" )]  
-[Route( "api/v{version:apiVersion}/[controller]" )]
+```[ApiVersion( "1.0" )]```  
+```[Route( "api/v{version:apiVersion}/FileItems" )]```
 
-tex: http://www.localhost/api/v1.0/Rest/{action}
+tex: http://www.localhost:25952/api/v1.0/FileItems/  
+## Nuvarande metoder:  
+[GET](#get)  
+[GET Id](#get-id)  
+[POST](#post)  
+[PUT](#put)  
+[DELETE](#delete)  
+
+# GET
+Sökväg: `http://www.localhost:25952/api/v1.0/FileItems/`  
+Returnerar: JSON-array med FileItem  
+Exempel på return:   
+```json  
+[
+  {
+    "id": 3,
+    "userId": 10,
+    "fileData": null,
+    "fileName": null,
+    "description": "test",
+    "created": "0001-01-01T00:00:00",
+    "private": false,
+    "dataType": "jpg",
+    "fileSize": 4
+  },
+  {
+    "id": 4,
+    "userId": 10,
+    "fileData": null,
+    "fileName": null,
+    "description": "testupdated2",
+    "created": "0001-01-01T00:00:00",
+    "private": false,
+    "dataType": "jpg",
+    "fileSize": 4
+  },
+  {
+    "id": 5,
+    "userId": 10,
+    "fileData": null,
+    "fileName": null,
+    "description": "test3",
+    "created": "0001-01-01T00:00:00",
+    "private": false,
+    "dataType": "jpg",
+    "fileSize": 4
+  },
+  {
+    "id": 6,
+    "userId": 10,
+    "fileData": null,
+    "fileName": null,
+    "description": "test3",
+    "created": "0001-01-01T00:00:00",
+    "private": false,
+    "dataType": "jpg",
+    "fileSize": 4
+  }
+]
+```
+
+# GET Id
+Sökväg: `http://www.localhost:25952/api/v1.0/FileItems/5/`  
+Returnerar: Ett JSON-object av typen FileItem  
+Exempel på return:
+```json
+{
+  "id": 4,
+  "userId": 10,
+  "fileData": null,
+  "fileName": null,
+  "description": "testupdated2",
+  "created": "0001-01-01T00:00:00",
+  "private": false,
+  "dataType": "jpg",
+  "fileSize": 4
+}
+```
+
+# POST
+Sökväg: `http://www.localhost:25952/api/v1.0/FileItems/`  
+Returnerar: Ett JSON-objekt av typen FileItem som skapades  
+Exempel på return:
+```json
+{
+  "id": 4,
+  "userId": 10,
+  "fileData": null,
+  "fileName": null,
+  "description": "testupdated2",
+  "created": "0001-01-01T00:00:00",
+  "private": false,
+  "dataType": "jpg",
+  "fileSize": 4
+}
+```
+
+# PUT
+Sökväg: `http://www.localhost:25952/api/v1.0/FileItems/4/`  
+Returnerar: 204 No Content för tillfället. Får man 204 så har ändringarna gått igenom ändå.  
+Exempel på objekt att skicka:  
+```json
+{
+  "id": 4,
+  "userId": 10,
+  "fileData": null,
+  "fileName": null,
+  "description": "testupdated2",
+  "created": "0001-01-01T00:00:00",
+  "private": false,
+  "dataType": "jpg",
+  "fileSize": 4
+}
+```
+
+# DELETE
+Sökväg: `http://www.localhost:25952/api/v1.0/FileItems/4/`  
+Returnerar: Ett JSON-Objekt av typen FileItem som raderades.  
+Exempel på return:
+```json
+{
+  "id": 4,
+  "userId": 10,
+  "fileData": null,
+  "fileName": null,
+  "description": "testupdated2",
+  "created": "0001-01-01T00:00:00",
+  "private": false,
+  "dataType": "jpg",
+  "fileSize": 4
+}
+```
