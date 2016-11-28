@@ -16,3 +16,6 @@ https://radu-matei.github.io/blog/signalr-core/
 Signal R Asp.Net
 
 https://www.asp.net/signalr/overview/getting-started
+
+API Versioning
+http://www.hanselman.com/blog/ASPNETCoreRESTfulWebAPIVersioningMadeEasy.aspx
