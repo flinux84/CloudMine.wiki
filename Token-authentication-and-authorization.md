@@ -1,4 +1,4 @@
-To log in send(POST) th1. is to http://serverurl/token
+To log in send(POST) this to http://serverurl/token
 
 > 
 > Content-Type: application/x-www-form-urlencoded
