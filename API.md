@@ -70,7 +70,7 @@ Returnerar: Ett JSON-object av typen FileItem
 Exempel på return:
 ```json
 {
-  "id": 4,
+  "id": 5,
   "userId": 10,
   "fileData": null,
   "fileName": null,
@@ -85,6 +85,7 @@ Exempel på return:
 # POST
 Sökväg: `http://www.localhost:25952/api/v1.0/FileItems/`  
 Returnerar: Ett JSON-objekt av typen FileItem som skapades  
+När man skickar objektet så ska det inte finnas en rad med "id", annars ser objektet ut precis som det nedanför  
 Exempel på return:
 ```json
 {
