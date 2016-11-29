@@ -1,9 +1,14 @@
 Sökväg och nuvarande version till api:t  
 
 ```[ApiVersion( "1.0" )]```  
-```[Route( "api/v{version:apiVersion}/FileItems" )]```
-
+```[Route( "api/v{version:apiVersion}/FileItems" )]```  
 tex: http://www.localhost:25952/api/v1.0/FileItems/  
+
+## POSTMAN  
+[Postman Collection](https://drive.google.com/open?id=0B_jB7lP6oxJfcGs3bGs5d09zU28)  
+Importera denna i Postman så bör ni får en collection med olika requests som ni kan testa mot servern.  
+DELETE requesten kan behöva ändra sin sökväg ifall det id:t inte finns kvar i databasen.
+
 ## Nuvarande metoder:  
 [GET](#get)  
 [GET Id](#get-id)  
