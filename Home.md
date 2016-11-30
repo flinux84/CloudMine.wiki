@@ -3,7 +3,7 @@ Backlogg begins with good planning of user stories....
 Här skapar vi en generell kravlista på hela projektet - epics.
 Bryts ner till features som personer kan arbeta på och lägga upp notes i "Projects".
 
-![](<a href="http://sv.tinypic.com?ref=21jaj4m" target="_blank"><img src="http://i63.tinypic.com/21jaj4m.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
+
 
 Funktionella Krav  - Epics
 
@@ -24,3 +24,5 @@ Icke-Funktionella Krav
 - Rest API
 - Ajax/Javascript Single Page för klientapplikationen
 (- SignalR)
+
+<a href="http://sv.tinypic.com?ref=v8k3vd" target="_blank"><img src="http://i68.tinypic.com/v8k3vd.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
