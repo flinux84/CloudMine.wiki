@@ -23,48 +23,37 @@ Exempel på return:
 ```json  
 [
   {
-    "id": 3,
-    "userId": 10,
-    "fileData": null,
-    "fileName": null,
-    "description": "test",
-    "created": "0001-01-01T00:00:00",
-    "private": false,
-    "dataType": "jpg",
-    "fileSize": 4
-  },
-  {
-    "id": 4,
-    "userId": 10,
-    "fileData": null,
-    "fileName": null,
-    "description": "testupdated2",
-    "created": "0001-01-01T00:00:00",
-    "private": false,
-    "dataType": "jpg",
-    "fileSize": 4
-  },
-  {
-    "id": 5,
-    "userId": 10,
-    "fileData": null,
+    "id": "0b7a9c08-dc4e-4aad-a849-6624ff367dbb",
+    "userId": "10",
     "fileName": null,
     "description": "test3",
-    "created": "0001-01-01T00:00:00",
+    "uploaded": "0001-01-01T00:00:00",
     "private": false,
     "dataType": "jpg",
-    "fileSize": 4
+    "fileSize": 4,
+    "dataChunk": null
   },
   {
-    "id": 6,
-    "userId": 10,
-    "fileData": null,
+    "id": "bbaee322-8d55-49e6-9bc4-f0768ba21ea2",
+    "userId": "10",
     "fileName": null,
     "description": "test3",
-    "created": "0001-01-01T00:00:00",
+    "uploaded": "0001-01-01T00:00:00",
     "private": false,
     "dataType": "jpg",
-    "fileSize": 4
+    "fileSize": 4,
+    "dataChunk": null
+  },
+  {
+    "id": "cacfccef-2e03-4a96-9da0-5b3c8c06e500",
+    "userId": "10",
+    "fileName": null,
+    "description": "test3",
+    "uploaded": "0001-01-01T00:00:00",
+    "private": false,
+    "dataType": "jpg",
+    "fileSize": 4,
+    "dataChunk": null
   }
 ]
 ```
@@ -75,15 +64,15 @@ Returnerar: Ett JSON-object av typen FileItem
 Exempel på return:
 ```json
 {
-  "id": 5,
-  "userId": 10,
-  "fileData": null,
-  "fileName": null,
-  "description": "testupdated2",
-  "created": "0001-01-01T00:00:00",
-  "private": false,
-  "dataType": "jpg",
-  "fileSize": 4
+    "id": "cacfccef-2e03-4a96-9da0-5b3c8c06e500",
+    "userId": "10",
+    "fileName": null,
+    "description": "test3",
+    "uploaded": "0001-01-01T00:00:00",
+    "private": false,
+    "dataType": "jpg",
+    "fileSize": 4,
+    "dataChunk": null
 }
 ```
 
@@ -94,15 +83,15 @@ När man skickar objektet så ska det inte finnas en rad med "id", annars ser ob
 Exempel på return:
 ```json
 {
-  "id": 4,
-  "userId": 10,
-  "fileData": null,
-  "fileName": null,
-  "description": "testupdated2",
-  "created": "0001-01-01T00:00:00",
-  "private": false,
-  "dataType": "jpg",
-  "fileSize": 4
+    "id": "cacfccef-2e03-4a96-9da0-5b3c8c06e500",
+    "userId": "10",
+    "fileName": null,
+    "description": "test3",
+    "uploaded": "0001-01-01T00:00:00",
+    "private": false,
+    "dataType": "jpg",
+    "fileSize": 4,
+    "dataChunk": null
 }
 ```
 
@@ -112,15 +101,15 @@ Returnerar: 204 No Content för tillfället. Får man 204 så har ändringarna g
 Exempel på objekt att skicka:  
 ```json
 {
-  "id": 4,
-  "userId": 10,
-  "fileData": null,
-  "fileName": null,
-  "description": "testupdated2",
-  "created": "0001-01-01T00:00:00",
-  "private": false,
-  "dataType": "jpg",
-  "fileSize": 4
+    "id": "cacfccef-2e03-4a96-9da0-5b3c8c06e500",
+    "userId": "10",
+    "fileName": null,
+    "description": "test3",
+    "uploaded": "0001-01-01T00:00:00",
+    "private": false,
+    "dataType": "jpg",
+    "fileSize": 4,
+    "dataChunk": null
 }
 ```
 
@@ -130,14 +119,14 @@ Returnerar: Ett JSON-Objekt av typen FileItem som raderades.
 Exempel på return:
 ```json
 {
-  "id": 4,
-  "userId": 10,
-  "fileData": null,
-  "fileName": null,
-  "description": "testupdated2",
-  "created": "0001-01-01T00:00:00",
-  "private": false,
-  "dataType": "jpg",
-  "fileSize": 4
+    "id": "cacfccef-2e03-4a96-9da0-5b3c8c06e500",
+    "userId": "10",
+    "fileName": null,
+    "description": "test3",
+    "uploaded": "0001-01-01T00:00:00",
+    "private": false,
+    "dataType": "jpg",
+    "fileSize": 4,
+    "dataChunk": null
 }
 ```
