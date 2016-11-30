@@ -3,6 +3,7 @@ Backlogg begins with good planning of user stories....
 Här skapar vi en generell kravlista på hela projektet - epics.
 Bryts ner till features som personer kan arbeta på och lägga upp notes i "Projects".
 
+![](<a href="http://sv.tinypic.com?ref=21jaj4m" target="_blank"><img src="http://i63.tinypic.com/21jaj4m.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
 
 Funktionella Krav  - Epics
 
